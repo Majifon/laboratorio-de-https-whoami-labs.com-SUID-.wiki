@@ -19,7 +19,7 @@ ctrl + u y se abrirá otra pagina con el código fuente.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 -Volver ala terminal dónde se esta realizando el análisis 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-4- para ingsrto 22 utilizaremos el siguiente comando que seria el ID encontrado( student@172.17.02) 
+4- para ingres!url(alt)!o 22 utilizaremos el siguiente comando que seria el ID encontrado( student@172.17.02) 
 *ssh student@172.17.02*
 Después solicitara el password encontrado en la pagina web (skylar/99) y nuestra terminal cambiara cuando se logue correctamente 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
